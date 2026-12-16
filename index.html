@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cris Cestas · Cestas personalizadas em Belo Horizonte</title>
+<meta name="description" content="Cestas de café da manhã e presentes personalizados sob encomenda, com entrega em Belo Horizonte e região.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Cris Cestas · Presentes que encantam">
+<meta property="og:description" content="Cestas de café da manhã e presentes personalizados sob encomenda em BH e região.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--musgo:#3d4530;--musgo2:#2c3222;--musgo3:#4f5a3d;--creme:#f7f0e8;--creme2:#efe4d8;--nude:#e8d2c6;--rose:#b9817a;--ouro:#b8975a;--tinta:#2a2620;--suave:#6f675d;
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--script:'Pinyon Script','Cormorant Garamond',cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section,header{scroll-margin-top:74px}
+body{font-family:var(--sans);background:var(--creme);color:var(--tinta);line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,92vw);margin:auto}
+.lbl{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--rose);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+h2 em,h1 em{font-style:italic;color:var(--rose)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.6rem;border-radius:999px;font:500 .82rem var(--sans);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;cursor:pointer;background:none;transition:.35s}
+.btn.f{background:var(--musgo);color:var(--creme);border-color:var(--musgo)}
+.btn.f:hover{background:var(--musgo2)}
+.btn.l{color:var(--creme)}
+.btn.l:hover{background:var(--creme);color:var(--musgo)}
+.btn.o:hover{background:var(--musgo);color:var(--creme);border-color:var(--musgo)}
+/* nav */
+nav{position:sticky;top:0;z-index:30;background:rgba(61,69,48,.94);backdrop-filter:blur(10px);color:var(--creme)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:1rem}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.logo b{font:400 1.75rem var(--serif);letter-spacing:.01em}
+.logo small{font:300 .62rem var(--sans);letter-spacing:.22em;text-transform:uppercase;opacity:.75;margin-top:.25rem}
+nav ul{display:flex;gap:1.6rem;list-style:none}
+nav ul a{text-decoration:none;font-size:.8rem;letter-spacing:.06em;opacity:.85}
+nav ul a:hover{opacity:1;color:var(--nude)}
+nav .btn{padding:.6rem 1.1rem;font-size:.72rem}
+@media(max-width:960px){nav ul{display:none}}
+/* hero */
+.hero{background:var(--musgo);color:var(--creme);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:3rem;align-items:center;min-height:calc(100vh - 74px);padding:4rem 0 5rem}
+.hero .lbl{color:var(--nude)}
+.hero h1{font-size:clamp(2.8rem,6.2vw,5.4rem);margin:1.2rem 0 1.4rem}
+.hero h1 em{color:var(--nude)}
+.hero p{max-width:34rem;opacity:.85;font-weight:300;font-size:1.05rem}
+.hero .cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2.2rem}
+.sig{font:2.4rem var(--script);color:var(--nude);margin-top:2.4rem;opacity:.9}
+.stage{position:relative;height:620px}
+.fr{position:absolute;border-radius:2px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.55);background:var(--musgo2)}
+.fr img{width:100%;height:100%;object-fit:cover}
+.fr.a{width:62%;height:74%;right:4%;top:4%;animation:fl 9s ease-in-out infinite}
+.fr.b{width:40%;height:44%;left:0;bottom:6%;animation:fl 11s ease-in-out infinite reverse;border:6px solid var(--creme)}
+.fr.c{width:30%;height:30%;right:0;bottom:0;animation:fl 8s ease-in-out infinite 1s;border:6px solid var(--creme)}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3e4c4,#b8975a 55%,#7d6236);box-shadow:0 20px 40px -10px rgba(0,0,0,.4);animation:fl 7s ease-in-out infinite}
+.orb.x{width:54px;height:54px;left:44%;top:6%}
+.orb.y{width:30px;height:30px;left:12%;top:30%;animation-delay:2s;background:radial-gradient(circle at 35% 30%,#fff2ee,#d9aea4 55%,#9c6a62)}
+.orb.z{width:20px;height:20px;right:36%;bottom:34%;animation-delay:1s}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-16px) rotate(.6deg)}}
+@media(prefers-reduced-motion:reduce){.fr,.orb{animation:none!important}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;min-height:auto}.stage{height:440px}}
+/* statement */
+.st{padding:7rem 0;text-align:center}
+.st p{font:italic 400 clamp(1.7rem,3.4vw,2.7rem)/1.3 var(--serif);max-width:52rem;margin:1.4rem auto 0}
+.st p span{color:var(--rose)}
+.num{display:flex;justify-content:center;gap:4rem;margin-top:3.5rem;flex-wrap:wrap}
+.num div{text-align:center}
+.num b{display:block;font:400 2.6rem var(--serif);color:var(--musgo)}
+.num small{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--suave)}
+/* catalog */
+.cat{padding:2rem 0 7rem}
+.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.head p{max-width:30rem;color:var(--suave)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2.2rem}
+.chips button{border:1px solid var(--nude);background:none;padding:.55rem 1.1rem;border-radius:999px;font:500 .75rem var(--sans);letter-spacing:.06em;cursor:pointer;color:var(--tinta);transition:.3s}
+.chips button.on,.chips button:hover{background:var(--musgo);color:var(--creme);border-color:var(--musgo)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.8rem}
+.pd{background:#fff;border-radius:2px;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s,box-shadow .5s}
+.pd:hover{transform:translateY(-6px);box-shadow:0 30px 60px -35px rgba(61,69,48,.45)}
+.pd .im{aspect-ratio:4/5;overflow:hidden;background:var(--creme2)}
+.pd .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.pd:hover .im img{transform:scale(1.05)}
+.pd .tx{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.pd .oc{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}
+.pd h3{font-size:1.5rem}
+.pd p{font-size:.86rem;color:var(--suave);flex:1}
+.pd .pr{font:500 1.05rem var(--serif);color:var(--musgo);margin-top:.4rem}
+.pd button{margin-top:.8rem;border:1px solid var(--musgo);background:none;color:var(--musgo);padding:.7rem;border-radius:999px;font:500 .72rem var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:.3s}
+.pd button:hover{background:var(--musgo);color:var(--creme)}
+/* extras */
+.ex{background:var(--creme2);padding:7rem 0}
+.ex .g{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:center}
+.ex .ph{position:relative;aspect-ratio:4/5}
+.ex .ph img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+.ex .ph img.mini{position:absolute;width:44%;height:auto;aspect-ratio:1;right:-8%;bottom:-8%;border:8px solid var(--creme2);animation:fl 9s ease-in-out infinite}
+.ex ul{list-style:none;margin-top:2rem;display:grid;gap:1.1rem}
+.ex li{display:grid;grid-template-columns:2.6rem 1fr;gap:1rem;padding-bottom:1.1rem;border-bottom:1px solid var(--nude)}
+.ex li i{font:italic 1.6rem var(--serif);color:var(--ouro);font-style:italic}
+.ex li b{font:500 1.25rem var(--serif);display:block}
+.ex li span{font-size:.88rem;color:var(--suave)}
+@media(max-width:860px){.ex .g{grid-template-columns:1fr}.ex .ph .mini{right:4%}}
+/* corporate */
+.corp{position:relative;color:var(--creme);padding:8rem 0;overflow:hidden;background:var(--musgo2)}
+.corp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3}
+.corp::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(44,50,34,.92) 0%,rgba(44,50,34,.55) 60%,rgba(44,50,34,.3));z-index:1}
+.corp .wrap{z-index:2}
+.corp .wrap{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+.corp .lbl{color:var(--nude)}
+.corp h2 em{color:var(--nude)}
+.corp p{opacity:.85;font-weight:300;margin:1.4rem 0 2rem;max-width:32rem}
+.corp .cards{display:grid;gap:1rem}
+.corp .cards div{background:rgba(247,240,232,.08);border:1px solid rgba(232,210,198,.25);padding:1.3rem 1.5rem;backdrop-filter:blur(6px)}
+.corp .cards b{font:500 1.3rem var(--serif);display:block;color:var(--nude)}
+.corp .cards span{font-size:.88rem;opacity:.8}
+@media(max-width:860px){.corp .wrap{grid-template-columns:1fr}}
+/* steps */
+.how{padding:7rem 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:3rem;counter-reset:s}
+.steps div{border-top:1px solid var(--musgo);padding-top:1.4rem}
+.steps div::before{counter-increment:s;content:"0" counter(s);font:italic 2.4rem var(--serif);color:var(--ouro);display:block;margin-bottom:.6rem}
+.steps b{font:500 1.35rem var(--serif);display:block;margin-bottom:.4rem}
+.steps span{font-size:.9rem;color:var(--suave)}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+/* gallery band */
+.band{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.band img{aspect-ratio:1;object-fit:cover;width:100%;filter:saturate(.95)}
+@media(max-width:700px){.band{grid-template-columns:repeat(3,1fr)}.band img:nth-child(n+4){display:none}}
+/* quiz */
+.qz{padding:7rem 0;background:var(--musgo);color:var(--creme)}
+.qz .lbl{color:var(--nude)}
+.qz h2 em{color:var(--nude)}
+.box{max-width:46rem;margin:2.6rem auto 0;background:rgba(247,240,232,.06);border:1px solid rgba(232,210,198,.25);padding:2.4rem;text-align:center}
+.bar{display:flex;gap:.4rem;justify-content:center;margin-bottom:1.6rem}
+.bar i{width:34px;height:3px;background:rgba(247,240,232,.25)}
+.bar i.on{background:var(--nude)}
+.box h3{font-size:1.9rem;margin-bottom:1.6rem}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.ops button{background:none;border:1px solid rgba(232,210,198,.4);color:var(--creme);padding:1rem;font:400 .95rem var(--sans);cursor:pointer;transition:.3s;text-align:left}
+.ops button:hover{background:var(--creme);color:var(--musgo)}
+.res img{width:150px;aspect-ratio:4/5;object-fit:cover;margin:0 auto 1.2rem;border:5px solid var(--creme)}
+.res p{opacity:.85;margin:0 auto 1.6rem;max-width:30rem}
+.res .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+@media(max-width:600px){.ops{grid-template-columns:1fr}}
+/* memory game */
+.mem{margin-top:4.5rem;text-align:center}
+.mem h3{font-size:clamp(1.8rem,3vw,2.4rem)}
+.mem h3 em{color:var(--nude)}
+.mem .sub{opacity:.8;margin:.6rem auto 1.6rem;max-width:34rem;font-weight:300}
+.mstat{display:flex;gap:2rem;justify-content:center;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--nude);margin-bottom:1.4rem}
+.mstat b{font:400 1.4rem var(--serif);color:var(--creme);letter-spacing:0;display:block}
+.mg{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;max-width:560px;margin:0 auto}
+.mc{display:block;width:100%;aspect-ratio:1;perspective:900px;cursor:pointer;border:none;background:none;padding:0}
+.mc .in{display:block;position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.mc.up .in,.mc.ok .in{transform:rotateY(180deg)}
+.mc .f,.mc .b{display:block;position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:2px}
+.mc .f{background:var(--musgo2);border:1px solid rgba(184,151,90,.5);display:grid!important;place-items:center;font:400 1.5rem var(--serif);color:var(--ouro)}
+.mc .f::after{content:"";position:absolute;inset:6px;border:1px solid rgba(184,151,90,.25)}
+.mc .b{transform:rotateY(180deg);overflow:hidden;border:3px solid var(--creme)}
+.mc .b img{width:100%;height:100%;object-fit:cover}
+.mc.ok .b{border-color:var(--ouro);box-shadow:0 0 0 2px rgba(184,151,90,.35)}
+.mc:focus-visible{outline:2px solid var(--nude);outline-offset:3px}
+.mwin{margin-top:1.6rem;min-height:3rem}
+.mwin p{font:italic 1.4rem var(--serif);color:var(--nude);margin-bottom:1rem}
+.mrow{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem}
+@media(max-width:520px){.mg{gap:.5rem}}
+@media(prefers-reduced-motion:reduce){.mc .in{transition:none}}
+/* about */
+.ab{padding:7rem 0}
+.ab .g{display:grid;grid-template-columns:.8fr 1.2fr;gap:4.5rem;align-items:center}
+.ab figure{margin:0 0 2.2rem}
+.ab .ph{position:relative}
+.ab .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.ab .ph::after{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--ouro);z-index:-1}
+.ab p{color:var(--suave);margin-top:1.2rem;max-width:34rem}
+.ab .sig{color:var(--musgo);font-size:2.8rem;margin-top:1.4rem}
+@media(max-width:860px){.ab .g{grid-template-columns:1fr}}
+.ded{position:absolute;left:-1.6rem;right:1.6rem;bottom:-2.2rem;background:rgba(247,240,232,.94);backdrop-filter:blur(6px);padding:1.4rem 1.6rem 1.2rem;border-left:3px solid var(--ouro);box-shadow:0 25px 50px -25px rgba(42,38,32,.5);animation:fl 10s ease-in-out infinite}
+.ded small{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--rose)}
+.ded p{font:italic 400 1.18rem/1.45 var(--serif);color:var(--tinta);margin:.5rem 0 .4rem!important;max-width:none!important}
+.ded b{font:400 1.9rem/1 var(--script);color:var(--musgo);font-weight:400}
+@media(max-width:860px){.ded{left:.8rem;right:.8rem}}
+/* per-basket messages */
+.it{border:1px solid var(--nude);background:var(--creme);padding:1.1rem;margin-top:.9rem;display:grid;grid-template-columns:1fr 1fr;gap:.8rem;text-align:left}
+.it,.it label,.it .hd{min-width:0}
+.it input,.it textarea{width:100%}
+.lista{min-width:0}
+.it .hd{grid-column:1/-1;display:flex;align-items:center;gap:.8rem}
+.it .hd img{width:46px;height:52px;object-fit:cover}
+.it .hd b{font:500 1.15rem var(--serif);flex:1}
+.it .full{grid-column:1/-1}
+.it input,.it textarea{background:#fff}
+.sug{display:flex;gap:.4rem;flex-wrap:wrap}
+.lista .sug button{border:1px solid var(--nude);background:#fff;border-radius:999px;padding:.35rem .8rem;font:400 .72rem var(--sans);cursor:pointer;color:var(--suave);text-transform:none;letter-spacing:0;margin:0}
+.lista .sug button:hover{border-color:var(--musgo);color:var(--musgo)}
+.cnt{font-size:.7rem;color:var(--suave);text-align:right;text-transform:none;letter-spacing:0}
+.card{grid-column:1/-1;background:#fffdf9;border:1px solid var(--creme2);box-shadow:0 12px 30px -20px rgba(42,38,32,.4);padding:1.2rem 1.4rem;position:relative;text-align:center}
+.card::before{content:"Cris Cestas";position:absolute;top:.6rem;right:.9rem;font:400 .62rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--ouro)}
+.card .t{font:400 1.6rem/1.1 var(--script);color:var(--musgo)}
+.card .m{font:italic 1.05rem/1.5 var(--serif);color:var(--tinta);margin:.5rem 0;white-space:pre-wrap;min-height:1.5em}
+.card .d{font:400 1.3rem var(--script);color:var(--rose)}
+.lista>p{margin:0}
+@media(max-width:600px){.it{grid-template-columns:1fr}}
+/* order */
+.ord{padding:7rem 0;background:var(--creme2)}
+.ord .g{display:grid;grid-template-columns:1fr 1.3fr;gap:4rem}
+.ord .info p{color:var(--suave);margin:1.2rem 0}
+.ord .info dl{display:grid;gap:1rem;margin-top:2rem}
+.ord dt{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}
+.ord dd{font:400 1.25rem var(--serif)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1rem;background:#fff;padding:2.2rem}
+form label{display:flex;flex-direction:column;gap:.35rem;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+form .full{grid-column:1/-1}
+input,select,textarea{font:400 .95rem var(--sans);padding:.8rem .9rem;border:1px solid var(--nude);background:var(--creme);color:var(--tinta);border-radius:2px;text-transform:none;letter-spacing:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--musgo);outline-offset:1px}
+textarea{min-height:90px;resize:vertical}
+.lista{grid-column:1/-1;border:1px dashed var(--nude);padding:1rem;font-size:.9rem;color:var(--suave)}
+.lista b{color:var(--tinta)}
+.lista button{border:none;background:none;color:var(--rose);cursor:pointer;font-size:.8rem;margin-left:.4rem}
+.out{grid-column:1/-1;font-size:.85rem;color:var(--rose)}
+.priv{grid-column:1/-1;font-size:.75rem;color:var(--suave)}
+@media(max-width:860px){.ord .g{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+footer{background:var(--musgo2);color:var(--creme);padding:4rem 0 2.5rem}
+footer .wrap{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:end}
+footer p{opacity:.7;font-size:.85rem}
+footer a{text-decoration:none;opacity:.85}
+.wa{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.4);z-index:40}
+.wa svg{width:28px;height:28px;fill:#fff}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(120px);background:var(--musgo);color:var(--creme);padding:.9rem 1.4rem;border-radius:999px;font-size:.85rem;transition:.4s;z-index:50}
+.toast.on{transform:translateX(-50%) translateY(0)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s,transform 1s}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body id="topo">
+<nav aria-label="Principal"><div class="wrap">
+ <a class="logo" href="#topo"><b>Cris Cestas</b><small>cestas de café da manhã</small></a>
+ <ul><li><a href="#colecao">Coleção</a></li><li><a href="#personalize">Personalize</a></li><li><a href="#corporativo">Corporativo</a></li><li><a href="#jogo">Jogos</a></li><li><a href="#sobre">A Cris</a></li></ul>
+ <a class="btn l" href="#encomenda">Encomendar</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+ <div>
+  <span class="lbl">Cestas personalizadas · Belo Horizonte</span>
+  <h1>Presentes que <em>encantam</em> antes mesmo de abrir</h1>
+  <p>Cestas de café da manhã e da tarde, boxes e presentes montados à mão, sob encomenda, com balão personalizado, flores e cartão escrito com carinho. Entrega em BH e região.</p>
+  <div class="cta"><a class="btn l" href="#colecao">Ver a coleção</a><a class="btn f" style="background:var(--creme);color:var(--musgo);border-color:var(--creme)" href="#encomenda">Fazer encomenda</a></div>
+  <div class="sig">com afeto, Cris</div>
+ </div>
+ <div class="stage" aria-hidden="true">
+  <div class="fr a"><img src="hero.jpg" alt=""></div>
+  <div class="fr b"><img src="c08.jpg" alt=""></div>
+  <div class="fr c"><img src="c05.jpg" alt=""></div>
+  <span class="orb x"></span><span class="orb y"></span><span class="orb z"></span>
+ </div>
+</div></header>
+
+<section class="st wrap rv">
+ <span class="lbl">A arte de presentear</span>
+ <p>Cada cesta é pensada para <span>uma pessoa</span>, uma data e uma história. Nada sai de prateleira: tudo é montado no dia, com produtos frescos e detalhes escolhidos para quem vai receber.</p>
+ <div class="num"><div><b>100%</b><small>sob encomenda</small></div><div><b>BH</b><small>e região</small></div><div><b>Cada</b><small>detalhe personalizado</small></div></div>
+</section>
+
+<section class="cat" id="colecao"><div class="wrap">
+ <div class="head rv"><div><span class="lbl">Coleção</span><h2>Para cada <em>ocasião</em></h2></div><p>Escolha uma ou mais cestas e adicione à sua lista. No fim, a encomenda segue pronta para o WhatsApp da Cris, que confirma valores, data e personalização.</p></div>
+ <div class="chips" id="chips" role="group" aria-label="Filtrar por ocasião"></div>
+ <div class="grid" id="pg"></div>
+</div></section>
+
+<div class="band" aria-hidden="true"><img src="croissant.jpg" alt=""><img src="c13.jpg" alt=""><img src="flores.jpg" alt=""><img src="c09.jpg" alt=""><img src="brinde.jpg" alt=""></div>
+
+<section class="ex" id="personalize"><div class="wrap g">
+ <div class="ph rv"><img src="cama.jpg" alt="Bandeja de café da manhã servida na cama"><img class="mini" src="c16.jpg" alt="Caneca de cerâmica personalizada com inicial"></div>
+ <div class="rv">
+  <span class="lbl">Personalize</span>
+  <h2>O detalhe que <em>fica na memória</em></h2>
+  <ul>
+   <li><i>i</i><div><b>Balão com nome ou frase</b><span>"Te amo", "Parabéns", "Seja bem-vindo"... com o nome de quem vai receber.</span></div></li>
+   <li><i>ii</i><div><b>Caneca de cerâmica com inicial</b><span>Um presente que continua na mesa depois do café.</span></div></li>
+   <li><i>iii</i><div><b>Orquídeas e flores</b><span>Orquídea, rosas e arranjos para deixar a cesta ainda mais especial.</span></div></li>
+   <li><i>iv</i><div><b>Cartão escrito à mão</b><span>A sua mensagem, com a letra e o cuidado que a ocasião pede.</span></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="corp" id="corporativo"><img src="corporativo.jpg" alt=""><div class="wrap">
+ <div class="rv"><span class="lbl">Presentes corporativos</span><h2>Sua empresa, lembrada com <em>elegância</em></h2><p>Para agradecer colaboradores, clientes e parceiros no Natal e em datas especiais. Kits com a identidade da sua marca, montados com o mesmo cuidado de uma cesta individual.</p><a class="btn l" href="#encomenda" data-oc="Corporativo">Solicitar proposta</a></div>
+ <div class="cards rv"><div><b>Com a sua marca</b><span>Tag, cartão e embalagem personalizados.</span></div><div><b>Brindes elegantes</b><span>Vinho, espumante, cafés especiais e doces finos.</span></div><div><b>Condições para empresas</b><span>Valores por volume e entrega programada.</span></div></div>
+</div></section>
+
+<section class="how wrap" id="como">
+ <div class="rv"><span class="lbl">Como encomendar</span><h2>Simples como <em>um bom café</em></h2></div>
+ <div class="steps rv">
+  <div><b>Escolha</b><span>Selecione a cesta na coleção ou descreva o que imagina.</span></div>
+  <div><b>Personalize</b><span>Balão, caneca, flores e a mensagem do cartão.</span></div>
+  <div><b>Agende</b><span>Informe a data, o horário e o bairro da entrega.</span></div>
+  <div><b>Confirme</b><span>A Cris confirma tudo pelo WhatsApp e envia o pagamento.</span></div>
+ </div>
+</section>
+
+<section class="qz" id="jogo"><div class="wrap">
+ <div style="text-align:center" class="rv"><span class="lbl">Passatempo</span><h2>Qual cesta combina com <em>quem você ama?</em></h2></div>
+ <div class="box" id="box" aria-live="polite"></div>
+
+ <div class="mem rv" id="memoria">
+  <span class="lbl">Passatempo</span>
+  <h3>Jogo da memória <em>Cris Cestas</em></h3>
+  <p class="sub">Vire as cartas e encontre os pares das cestas. Quanto menos jogadas, mais doce a vitória.</p>
+  <div class="mstat"><div><b id="mj">0</b>jogadas</div><div><b id="mp">0/8</b>pares</div><div><b id="mt">0:00</b>tempo</div></div>
+  <div class="mg" id="mg" role="grid" aria-label="Cartas do jogo da memória"></div>
+  <div class="mwin" id="mwin" aria-live="polite"></div>
+  <div class="mrow"><button class="btn l" type="button" id="mre">Embaralhar e recomeçar</button></div>
+ </div>
+</div></section>
+
+<section class="ab" id="sobre"><div class="wrap g">
+ <figure class="ph rv"><img src="c00.jpg" alt="Cris, criadora da Cris Cestas"><figcaption class="ded"><small>Dedicatória</small><p>À Cris, uma pessoa incrível, que transforma carinho em presente e faz de cada entrega um abraço. Obrigado por adoçar os dias de tanta gente.</p><b>com admiração</b></figcaption></figure>
+ <div class="rv">
+  <span class="lbl">Quem prepara</span>
+  <h2>Gestos simples, <em>lembranças inesquecíveis</em></h2>
+  <p>A Cris Cestas nasceu da vontade de transformar presentes em momentos. Cada cesta é montada pessoalmente pela Cris, do laço de cetim ao último bombom, para que quem recebe sinta o carinho de quem enviou.</p>
+  <p>Aniversários, nascimentos, formaturas, declarações de amor, pedidos especiais ou um simples "pensei em você": aqui, toda ocasião merece uma surpresa à altura.</p>
+  <div class="sig">Cris</div>
+ </div>
+</div></section>
+
+<section class="ord" id="encomenda"><div class="wrap g">
+ <div class="info rv">
+  <span class="lbl">Encomenda</span>
+  <h2>Vamos montar a <em>sua surpresa</em></h2>
+  <p>Preencha os detalhes e envie. A mensagem abre no WhatsApp da Cris já organizada, e ela responde com o valor final e a forma de pagamento.</p>
+  <dl><div><dt>WhatsApp</dt><dd><a href="https://wa.me/5531998336405" target="_blank" rel="noopener noreferrer">(31) 99833-6405</a></dd></div><div><dt>Instagram</dt><dd><a href="https://www.instagram.com/cestas.criss/" target="_blank" rel="noopener noreferrer">@cestas.criss</a></dd></div><div><dt>E-mail</dt><dd><a href="mailto:crisvidotti1@gmail.com">crisvidotti1@gmail.com</a></dd></div><div><dt>Entregas</dt><dd>Belo Horizonte e região, sob encomenda</dd></div><div><dt>Atendimento</dt><dd>Segunda a sexta, 6h às 20h<br>Sábado, 6h às 18h · Domingo fechado</dd></div></dl>
+ </div>
+ <form id="fo" class="rv" novalidate>
+  <div class="lista full" id="lista"></div>
+  <label>Seu nome<input id="nome" maxlength="60" autocomplete="name" required></label>
+  <label>Ocasião<select id="oc"><option>Aniversário</option><option>Amor</option><option>Maternidade</option><option>Formatura</option><option>Kids</option><option>Café da manhã</option><option>Fit</option><option>Corporativo</option><option>Outra</option></select></label>
+  <label>Data da entrega<input id="dt" type="date"></label>
+  <label>Período<select id="per"><option>Manhã (café da manhã)</option><option>Tarde (café da tarde)</option><option>A combinar</option></select></label>
+  <label class="full">Bairro e cidade da entrega<input id="bai" maxlength="80" placeholder="Ex.: Savassi, Belo Horizonte"></label>
+  <label class="full">Adicionais<select id="add"><option>Nenhum</option><option>Caneca com inicial</option><option>Orquídea</option><option>Caneca e orquídea</option></select></label>
+  <label class="full">Observações gerais<textarea id="msg" maxlength="400" placeholder="Opcional: restrições alimentares, cores preferidas, horário exato..."></textarea></label>
+  <button class="btn f full" type="submit" style="justify-content:center">Enviar encomenda pelo WhatsApp</button>
+  <div class="out" id="out" role="status"></div>
+  <p class="priv">Seus dados não ficam salvos no site: eles vão apenas na mensagem que você mesmo envia pelo WhatsApp. O endereço completo é combinado diretamente com a Cris.</p>
+ </form>
+</div></section>
+
+<footer><div class="wrap">
+ <div><div class="logo"><b>Cris Cestas</b><small>cestas de café da manhã</small></div><p style="margin-top:1rem">Cestas de café da manhã e da tarde personalizadas · Belo Horizonte e região</p><p>Seg. a sex. 6h–20h · Sáb. 6h–18h · Dom. fechado</p></div>
+ <p><a href="https://www.instagram.com/cestas.criss/" target="_blank" rel="noopener noreferrer">Instagram @cestas.criss</a> · <a href="https://wa.me/5531998336405" target="_blank" rel="noopener noreferrer">WhatsApp (31) 99833-6405</a> · <a href="mailto:crisvidotti1@gmail.com">crisvidotti1@gmail.com</a></p>
+</div></footer>
+
+<a class="wa" href="https://wa.me/5531998336405" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.7-.4z"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+'use strict';
+const WHATS='5531998336405';
+const PR=[
+ {n:'Cesta Formatura',o:'Formatura',d:'Urso de pelúcia, balão personalizado e delícias para celebrar uma conquista.',img:'c01.jpg'},
+ {n:'Cesta Kids',o:'Kids',d:'Doces, guloseimas e decoração divertida para encantar a criançada.',img:'c02.jpg'},
+ {n:'Cesta Maternidade',o:'Maternidade',d:'Balão com o nome do bebê, laços delicados e tons suaves para as boas-vindas.',img:'c03.jpg'},
+ {n:'Caixa Maternidade',o:'Maternidade',d:'Ternura em cada detalhe para celebrar a chegada de uma nova vida.',img:'c11.jpg'},
+ {n:'Box Elegance',o:'Aniversário',d:'Vinho, flores secas, chocolates finos e laço dourado para uma ocasião inesquecível.',img:'c04.jpg'},
+ {n:'Box Dourada Parabéns',o:'Aniversário',d:'Caixa dourada com balão personalizado, laço e sabores selecionados.',img:'c06.jpg'},
+ {n:'Café M Aniversário',o:'Aniversário',d:'Orquídea, balão, mini bolo com vela, cappuccino, suco, frios e doces.',img:'c13.jpg'},
+ {n:'Café na Caixa',o:'Aniversário',d:'Especial de aniversário com balões em preto e prata.',img:'c15.jpg'},
+ {n:'Box Amor',o:'Amor',d:'Balão dourado "Amor", caneca e delícias para declarar o que se sente.',img:'c05.jpg'},
+ {n:'Abraço em Forma de Presente',o:'Amor',d:'Ursinho para abraçar, balão "Te amo" e delícias românticas.',img:'c07.jpg'},
+ {n:'Caixa de Madeira Te Amo',o:'Amor',d:'Caixa de madeira com laço de cetim vermelho e sabores irresistíveis.',img:'c09.jpg'},
+ {n:'Orquídea & Cappuccino',o:'Amor',d:'Orquídeas, chocolates, cappuccino e mimos especiais.',img:'c08.jpg'},
+ {n:'Café P com Nuvem de Balões',o:'Café da manhã',d:'Frutas fresquinhas, pães, doces e uma nuvem de balões.',img:'c10.jpg'},
+ {n:'Café com Xícara',o:'Café da manhã',d:'Cesta de café da manhã ou da tarde acompanhada de xícara.',img:'c14.jpg',p:115},
+ {n:'Café com Caneca Charmosa',o:'Café da manhã',d:'Caneca personalizada e delícias selecionadas.',img:'c17.jpg'},
+ {n:'Cesta de Delícias',o:'Café da manhã',d:'Frutas, sabores selecionados e detalhes que encantam.',img:'c19.jpg'},
+ {n:'Presente com Charme',o:'Café da manhã',d:'Apresentação encantadora com laço de cetim e sabores finos.',img:'c18.jpg'},
+ {n:'Cesta Fit',o:'Fit',d:'Sabor, cuidado e leveza para quem ama se cuidar.',img:'c12.jpg'}
+];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl=v=>'R$ '+v.toFixed(2).replace('.',',');
+const $=id=>document.getElementById(id);
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)};
+let fo='Todas';const sel=new Set();
+const ocs=['Todas',...new Set(PR.map(p=>p.o))];
+const drawChips=()=>{$('chips').innerHTML=ocs.map(o=>`<button type="button" data-o="${esc(o)}" class="${o===fo?'on':''}" aria-pressed="${o===fo}">${esc(o)}</button>`).join('')};
+const drawCat=()=>{drawChips();$('pg').innerHTML=PR.map((p,i)=>({...p,i})).filter(p=>fo==='Todas'||p.o===fo).map(p=>`<article class="pd"><div class="im"><img src="${p.img}" alt="${esc(p.n)}" loading="lazy"></div><div class="tx"><span class="oc">${esc(p.o)}</span><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><span class="pr">${p.p?'A partir de '+brl(p.p):'Valor sob consulta'}</span><button type="button" data-add="${p.i}">${sel.has(p.i)?'Na sua lista ✓':'Quero esta'}</button></div></article>`).join('')};
+$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(b){fo=b.dataset.o;drawCat()}});
+const M={};
+const SUG={'Aniversário':['Feliz aniversário! Que o seu novo ciclo seja tão doce quanto este café.','Parabéns! Hoje o dia é todo seu, aproveite cada detalhe.'],'Amor':['Para começar o dia sabendo o quanto você é amado(a).','Te amo hoje, amanhã e em todos os cafés da manhã.'],'Maternidade':['Seja bem-vindo(a) ao mundo! Muito amor para a nova família.','Uma nova história começa. Parabéns pela chegada!'],'Formatura':['Parabéns pela conquista! Muito orgulho de você.','O mundo é seu. Que venham novos sonhos!'],'Kids':['Feliz aniversário! Muita alegria e diversão no seu dia.'],'Café da manhã':['Pensei em você logo cedo. Tenha um dia lindo!','Um café com carinho para alegrar o seu dia.'],'Fit':['Saúde, sabor e carinho para você. Tenha um ótimo dia!']};
+const card=i=>{const m=M[i]||{};return `<span class="t">${esc(m.para?'Para '+m.para:'Para você')}</span><p class="m">${esc(m.msg||'A sua mensagem aparecerá aqui, do jeito que vai no cartão.')}</p><span class="d">${esc(m.de?'Com carinho, '+m.de:'Com carinho')}</span>`};
+const drawList=()=>{const L=[...sel];if(!L.length){$('lista').innerHTML='<p>Nenhuma cesta selecionada ainda. Escolha na <a href="#colecao">coleção</a> e personalize aqui a mensagem de cada uma.</p>';return}
+ $('lista').innerHTML='<p><b>Suas cestas e mensagens</b> · cada cesta pode ter um destinatário e um cartão diferente.</p>'+L.map(i=>{const m=M[i]||(M[i]={para:'',de:'',bal:'',msg:''});const sg=SUG[PR[i].o]||SUG['Café da manhã'];return `<div class="it" data-it="${i}">
+ <div class="hd"><img src="${PR[i].img}" alt=""><b>${esc(PR[i].n)}</b><button type="button" data-rm="${i}" aria-label="Remover ${esc(PR[i].n)}">remover</button></div>
+ <label>Para (quem recebe)<input data-f="para" maxlength="40" value="${esc(m.para)}" placeholder="Ex.: Ana"></label>
+ <label>De (quem envia)<input data-f="de" maxlength="40" value="${esc(m.de)}" placeholder="Ex.: Carlos"></label>
+ <label class="full">Frase ou nome no balão<input data-f="bal" maxlength="30" value="${esc(m.bal)}" placeholder="Ex.: Feliz aniversário, Ana!"></label>
+ <label class="full">Mensagem do cartão<textarea data-f="msg" maxlength="300" placeholder="Escreva a sua dedicatória">${esc(m.msg)}</textarea><span class="cnt"><span data-c>${m.msg.length}</span>/300</span></label>
+ <div class="sug full">${sg.map(t=>`<button type="button" data-s="${esc(t)}">${esc(t.length>42?t.slice(0,40)+'…':t)}</button>`).join('')}</div>
+ <div class="card" data-card aria-label="Prévia do cartão">${card(i)}</div></div>`}).join('')};
+$('lista').addEventListener('input',e=>{const f=e.target.dataset.f;if(!f)return;const it=e.target.closest('[data-it]');const i=+it.dataset.it;M[i][f]=e.target.value;it.querySelector('[data-card]').innerHTML=card(i);if(f==='msg')it.querySelector('[data-c]').textContent=e.target.value.length});
+$('lista').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const it=b.closest('[data-it]');const i=+it.dataset.it;M[i].msg=b.dataset.s;const ta=it.querySelector('textarea');ta.value=b.dataset.s;it.querySelector('[data-c]').textContent=b.dataset.s.length;it.querySelector('[data-card]').innerHTML=card(i)});
+$('pg').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const i=+b.dataset.add;sel.has(i)?sel.delete(i):sel.add(i);drawCat();drawList();if(sel.has(i)){$('oc').value=PR[i].o;toast(PR[i].n+' adicionada à sua encomenda')}});
+$('lista').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b){sel.delete(+b.dataset.rm);drawCat();drawList()}});
+document.querySelectorAll('[data-oc]').forEach(a=>a.addEventListener('click',()=>{$('oc').value=a.dataset.oc}));
+const td=new Date();td.setDate(td.getDate()+1);$('dt').min=td.toISOString().slice(0,10);
+$('fo').addEventListener('submit',e=>{e.preventDefault();const out=$('out');const nm=$('nome').value.trim();if(!nm){out.textContent='Informe o seu nome para continuar.';$('nome').focus();return}
+ if($('dt').value&&new Date($('dt').value+'T12:00').getDay()===0){out.textContent='Aos domingos a Cris não faz entregas. Escolha outra data, por favor.';$('dt').focus();return}
+ const dt=$('dt').value?$('dt').value.split('-').reverse().join('/'):'a combinar';
+ const it=[...sel].map((i,k)=>{const m=M[i]||{};return `${k+1}) ${PR[i].n}`+(m.para?`\n   Para: ${m.para.trim()}`:'')+(m.de?`\n   De: ${m.de.trim()}`:'')+(m.bal?`\n   Balão: ${m.bal.trim()}`:'')+(m.msg?`\n   Cartão: "${m.msg.trim()}"`:'')}).join('\n\n')||'• A definir com a Cris';
+ const txt=`Olá, Cris! Quero encomendar uma cesta:\n${it}\n\nOcasião: ${$('oc').value}\nEntrega: ${dt} · ${$('per').value}\nBairro/cidade: ${$('bai').value.trim()||'a combinar'}\nAdicionais: ${$('add').value}${$('msg').value.trim()?'\nObservações: '+$('msg').value.trim():''}\n\nNome: ${nm}`;
+ const url=`https://wa.me/${WHATS}?text=${encodeURIComponent(txt)}`;
+ out.textContent='';const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Se o WhatsApp não abrir, toque aqui para enviar a encomenda.';out.append(a);window.open(url,'_blank','noopener');});
+/* quiz */
+const Q=[
+ ['Para quem é o presente?',[['Meu amor','a'],['Mãe, pai ou família','c'],['Um bebê que chegou','m'],['Amigos ou equipe','f']]],
+ ['Qual o momento ideal?',[['Café da manhã surpresa','c'],['Jantar ou noite especial','a'],['Visita na maternidade','m'],['Comemoração com brinde','f']]],
+ ['Qual detalhe não pode faltar?',[['Balão "Te amo"','a'],['Frutas e pães fresquinhos','c'],['Laços em tons suaves','m'],['Espumante gelado','f']]],
+ ['Como você quer que a pessoa se sinta?',[['Amada','a'],['Acolhida','c'],['Abraçada pela chegada','m'],['Celebrada','f']]]
+];
+const R={a:['Romântica','Uma declaração em forma de presente: ursinho, balão "Te amo" e delícias para dividir.',9],c:['Café com Afeto','Um café da manhã completo para começar o dia sentindo o seu carinho.',12],m:['Doce Chegada','Tons suaves, balão com o nome do bebê e mimos para a nova família.',2],f:['Celebração','Elegância, brilho e espumante para brindar uma conquista.',4]};
+let step=0,score={};
+const draw=()=>{const bar=`<div class="bar">${Q.map((_,i)=>`<i class="${i<=step?'on':''}"></i>`).join('')}</div>`;
+ if(step<Q.length){const [q,o]=Q[step];$('box').innerHTML=bar+`<h3>${q}</h3><div class="ops">${o.map(([t,k])=>`<button type="button" data-k="${k}">${t}</button>`).join('')}</div>`;return}
+ const k=Object.keys(score).sort((a,b)=>score[b]-score[a])[0];const [t,d,i]=R[k];
+ $('box').innerHTML=`<div class="res"><span class="lbl" style="color:var(--nude)">Sua cesta ideal</span><img src="${PR[i].img}" alt="${esc(PR[i].n)}"><h3>${t}</h3><p>${d} Sugestão: <b>${esc(PR[i].n)}</b>.</p><div class="row"><button class="btn l" type="button" data-pick="${i}">Quero esta</button><button class="btn l" type="button" id="again">Jogar de novo</button></div></div>`};
+$('box').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='again'){step=0;score={};draw();return}
+ if(b.dataset.pick){const i=+b.dataset.pick;sel.add(i);$('oc').value=PR[i].o;drawCat();drawList();location.hash='encomenda';return}
+ if(b.dataset.k){score[b.dataset.k]=(score[b.dataset.k]||0)+1;step++;draw()}});
+drawCat();drawList();draw();
+/* memory */
+const MI=[1,3,5,7,8,11,13,17];let mdeck=[],mopen=[],mj=0,mp=0,mlock=false,mtimer=null,msec=0;
+const mfmt=x=>Math.floor(x/60)+':'+String(x%60).padStart(2,'0');
+const mstart=()=>{mdeck=[...MI,...MI].map(v=>({v,r:Math.random()})).sort((a,b)=>a.r-b.r).map(o=>o.v);mopen=[];mj=0;mp=0;msec=0;mlock=false;clearInterval(mtimer);mtimer=null;
+ $('mj').textContent='0';$('mp').textContent='0/8';$('mt').textContent='0:00';$('mwin').innerHTML='';
+ $('mg').innerHTML=mdeck.map((v,i)=>`<button type="button" class="mc" data-i="${i}" aria-label="Carta ${i+1}, virada para baixo"><span class="in"><span class="f">CC</span><span class="b"><img src="${PR[v].img}" alt=""></span></span></button>`).join('')};
+$('mg').addEventListener('click',e=>{const c=e.target.closest('.mc');if(!c||mlock||c.classList.contains('up')||c.classList.contains('ok'))return;
+ if(!mtimer)mtimer=setInterval(()=>{msec++;$('mt').textContent=mfmt(msec)},1000);
+ c.classList.add('up');c.setAttribute('aria-label',PR[mdeck[+c.dataset.i]].n);mopen.push(c);
+ if(mopen.length<2)return;mj++;$('mj').textContent=mj;const [a,b]=mopen;mopen=[];
+ if(mdeck[+a.dataset.i]===mdeck[+b.dataset.i]){a.classList.add('ok');b.classList.add('ok');mp++;$('mp').textContent=mp+'/8';
+  if(mp===8){clearInterval(mtimer);const v=mj<=12?'Memória de quem nunca esquece uma data especial!':mj<=18?'Muito bem! Você tem olho para os detalhes.':'Conseguiu! Agora é só escolher a sua favorita.';
+   $('mwin').innerHTML=`<p>${v}</p><span class="lbl" style="color:var(--nude)">${mj} jogadas em ${mfmt(msec)}</span><div class="mrow"><a class="btn l" href="#colecao">Ver a coleção</a></div>`}}
+ else{mlock=true;setTimeout(()=>{a.classList.remove('up');b.classList.remove('up');a.setAttribute('aria-label','Carta virada para baixo');b.setAttribute('aria-label','Carta virada para baixo');mlock=false},900)}});
+$('mre').addEventListener('click',mstart);
+mstart();
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
